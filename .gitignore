@@ -1,0 +1,16 @@
+# Environment variables — never upload API keys
+.env
+
+# Python virtual environment — too large, not needed
+venv/
+
+# Python cache files — auto-generated, not needed
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/
