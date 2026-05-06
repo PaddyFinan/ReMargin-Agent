@@ -205,11 +205,19 @@ After a full season of stored model predictions vs actual results, train a logis
 Premier League, La Liga, Bundesliga, Ligue 1 — same pipeline, different competition codes. Diffeent markets such as moneylines, spreads, team goals, Player props using Poisson applied to individual statistics. Price movement model on prediction market contracts. Full web application. Advisor marketplace.
 
 **Phase 6 — Full Product**
-Two-layer UX — Journey 1 is a clean match and player intelligence browse experience (FotMob meets Bloomberg). Zero model outputs visible. A subtle edge indicator signals when Pick Advisor has identified meaningful edge without revealing it. Journey 2 is the full quantitative analysis layer, user-initiated, never pushed — model probability, de-vigged implied odds, prediction market contract price, edge in cents, confidence range with sample size, numbered key factors, risk disclosures. No star ratings, no bet buttons, no sportsbook links. A research note.
+
+Two-layer UX — Journey 1 is a clean match and player intelligence browse experience (FotMob meets Bloomberg). Zero model outputs visible. A subtle edge indicator signals when meaningful edge has been identified without revealing it. Journey 2 is the full quantitative analysis layer, user-initiated, never pushed — model probability, de-vigged implied odds, prediction market contract price, edge in cents, confidence range with sample size, numbered key factors, risk disclosures. No star ratings, no bet buttons, no sportsbook links. A research note.
+
 Price Movement Probability Indicator — a separate but connected model that projects the probability a contract price reaches a target value before kickoff, trained on proprietary data collected passively from day one.
+
 Correlated position builder — shows how two prediction market positions move together via correlation matrix. Portfolio thinking, not parlay building.
+
 Advisor marketplace — credentialed sports traders publish their own models, qualified by calibration quality not win records. Professional accreditation, not tipster leaderboard.
+
 Revenue model — subscription only. No affiliate links, no bet buttons, no sportsbook partnerships. Ever.
+
+---
+
 ---
 
 ## How to run it
